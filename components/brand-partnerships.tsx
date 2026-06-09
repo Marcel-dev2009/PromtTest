@@ -275,8 +275,8 @@ export default function BrandPartnerships() {
           transition={{ duration: 0.8, delay: 0.4 }}
         >
           <blockquote className="font-playfair text-xl italic text-white md:text-2xl">
-            "Collaborating with global brands to create meaningful impact has been one of the most rewarding aspects of
-            my journey."
+            Collaborating with global brands to create meaningful impact has been one of the most rewarding aspects of
+            my journey.
           </blockquote>
           <div className="mt-4 text-lg font-medium text-secondary-400">— Owoh Rejoice</div>
         </motion.div>

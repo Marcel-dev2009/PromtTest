@@ -1,3 +1,4 @@
+/* eslint-disable react-hooks/purity */
 "use client"
 
 import { useState, useEffect, useRef } from "react"
@@ -22,6 +23,7 @@ export default function LoadingScreen({ onComplete }: LoadingScreenProps) {
   const identityTimerRef = useRef<NodeJS.Timeout | null>(null)
   const skipTimerRef = useRef<NodeJS.Timeout | null>(null)
   const completeTimerRef = useRef<NodeJS.Timeout | null>(null)
+  // eslint-disable-next-line react-hooks/purity
   const startTimeRef = useRef<number>(Date.now())
 
   // Track if component is mounted

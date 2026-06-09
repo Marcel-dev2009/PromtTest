@@ -5,8 +5,8 @@ import { Button } from "@/components/ui/button"
 import { Badge } from "@/components/ui/badge"
 import Image from "next/image"
 import Link from "next/link"
-import { products } from "@/components/data/vault-data"
-
+// import { products } from "@/components/data/vault-data"
+import { products } from "@/data/vault-data"
 // Get only featured products (limit to 3 for the peek)
 const featuredProducts = products.filter((product) => product.featured).slice(0, 3)
 
@@ -44,7 +44,7 @@ export default function ProductPeek() {
             </span>
           </h2>
           <p className="mx-auto max-w-2xl text-lg text-slate-300">
-            Discover premium resources designed to help you excel in today's digital landscape and transform your
+            Discover premium resources designed to help you excel in today&apos;s digital landscape and transform your
             career.
           </p>
         </div>

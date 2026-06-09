@@ -3,7 +3,8 @@
 import { useRouter } from "next/navigation"
 import { motion } from "framer-motion"
 import { Code, Users, Lightbulb, Globe, Clock, LayoutGrid, ArrowRight } from "lucide-react"
-import { projectCategories } from "@/components/data/projects-data"
+// import { projectCategories } from "@/components/data/projects-data"
+import { projectCategories } from "@/data/projects-data"
 
 export default function ProjectCategories() {
   const router = useRouter()

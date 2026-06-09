@@ -100,7 +100,7 @@ export default function TestimonialSlider() {
                     ))}
                   </div>
                   <blockquote className="mb-4 text-lg italic text-slate-300">
-                    "{testimonials[current].content}"
+                    &quote;{testimonials[current].content}&quote;
                   </blockquote>
                   <div>
                     <p className="font-bold text-white">{testimonials[current].name}</p>

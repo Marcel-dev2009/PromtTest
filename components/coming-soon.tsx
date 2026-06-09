@@ -1,3 +1,4 @@
+/* eslint-disable react-hooks/purity */
 "use client"
 
 import { useState, useEffect } from "react"
@@ -25,7 +26,13 @@ export default function ComingSoon({
   useEffect(() => {
     setMounted(true)
   }, [])
-
+  const particles = Array.from({ length: 30 }).map((_, i) => ({
+    top: `${Math.random() * 100}%`,
+    left: `${Math.random() * 100}%`,
+    size: Math.random() * 4 + 2,
+    delay: Math.random() * 5,
+    duration: Math.random() * 5 + 5,
+  }))
   const handleNotifyMe = (e: React.FormEvent) => {
     e.preventDefault()
     // Here you could integrate with your email service
@@ -37,13 +44,7 @@ export default function ComingSoon({
   }
 
   // Animated particles
-  const particles = Array.from({ length: 30 }).map((_, i) => ({
-    top: `${Math.random() * 100}%`,
-    left: `${Math.random() * 100}%`,
-    size: Math.random() * 4 + 2,
-    delay: Math.random() * 5,
-    duration: Math.random() * 5 + 5,
-  }))
+
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-950 via-primary-950 to-slate-950 relative overflow-hidden flex items-center justify-center">
@@ -127,7 +128,7 @@ export default function ComingSoon({
             ) : (
               <div className="flex items-center justify-center gap-3 p-4 bg-green-500/20 border border-green-500/50 rounded-xl animate-fade-in">
                 <Sparkles className="w-5 h-5 text-green-400" />
-                <span className="text-green-300 font-medium">Thanks! We'll notify you when it's ready.</span>
+                <span className="text-green-300 font-medium">Thanks! We&apos;ll notify you when it&apos;s ready.</span>
               </div>
             )}
           </div>

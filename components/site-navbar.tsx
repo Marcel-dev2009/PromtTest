@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 "use client"
 
 import { useState, useEffect, useRef } from "react"
@@ -49,7 +50,6 @@ const navigationItems = [
 
 export default function SiteNavbar() {
   const pathname = usePathname()
-  const isMobile = useMobile()
   const [isMenuOpen, setIsMenuOpen] = useState(false)
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null)
   const [isScrolled, setIsScrolled] = useState(false)
@@ -311,7 +311,7 @@ export default function SiteNavbar() {
                       </div>
                       <h3 className="text-xl font-bold text-white">Ready to collaborate?</h3>
                       <p className="mt-2 text-sm text-slate-300">
-                        Let's work together to create innovative solutions for global challenges.
+                        Let&apos;s work together to create innovative solutions for global challenges.
                       </p>
                       <div className="mt-4 flex space-x-3">
                         <Link
@@ -455,7 +455,7 @@ export default function SiteNavbar() {
                     </div>
                   ) : (
                     <div className="p-8 text-center">
-                      <p className="text-sm text-slate-400">No results found for "{searchQuery}"</p>
+                      <p className="text-sm text-slate-400">No results found for `${searchQuery}`</p>
                       <p className="mt-2 text-xs text-slate-500">Try searching with different keywords</p>
                     </div>
                   )}

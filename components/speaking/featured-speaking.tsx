@@ -6,7 +6,8 @@ import Link from "next/link"
 import { motion, useInView } from "framer-motion"
 import { Calendar, MapPin, ExternalLink, Play, Mic } from "lucide-react"
 import { Button } from "@/components/ui/button"
-import { speakingEngagements } from "@/components/data/speaking-engagements"
+// import { speakingEngagements } from "@/components/data/speaking-engagements"
+import { speakingEngagements } from "@/data/speaking-engagements"
 
 // Get featured engagements
 const featuredEngagements = speakingEngagements

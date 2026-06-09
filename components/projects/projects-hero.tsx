@@ -1,6 +1,6 @@
 "use client"
 
-import { useState, type FormEvent } from "react"
+import { useState, type SubmitEvent} from "react"
 import { useRouter } from "next/navigation"
 import { motion } from "framer-motion"
 import { Search, Filter, ArrowRight } from "lucide-react"
@@ -14,7 +14,7 @@ export default function ProjectsHero() {
   const [selectedIndustry, setSelectedIndustry] = useState("All Industries")
 
   // Handle search submission
-  const handleSearch = (e: FormEvent) => {
+  const handleSearch = (e: SubmitEvent) => {
     e.preventDefault()
 
     // Construct the query string

@@ -79,7 +79,7 @@ export default function Biography() {
 
               <h3>Personal Mission</h3>
               <p>
-                Rejoice's mission is to inspire, build, and empower individuals—especially youth and underrepresented
+                Rejoice&apos;s mission is to inspire, build, and empower individuals—especially youth and underrepresented
                 communities—through powerful stories, transformative technology, scalable education, and visionary
                 leadership.
               </p>
@@ -109,9 +109,9 @@ export default function Biography() {
                 <Quote className="h-10 w-10 flex-shrink-0 text-secondary-500" />
                 <div>
                   <blockquote className="text-lg font-medium italic text-slate-700 dark:text-slate-200">
-                    "I believe in the power of technology to transform lives and communities. My goal is to build
-                    bridges between innovation and impact, ensuring that digital transformation serves humanity's
-                    greatest needs."
+                    &quot;I believe in the power of technology to transform lives and communities. My goal is to build
+                    bridges between innovation and impact, ensuring that digital transformation serves humanity&apos;s
+                    greatest needs.&quot;
                   </blockquote>
                   <p className="mt-2 text-right text-sm font-semibold text-slate-900 dark:text-white">— Owoh Rejoice</p>
                 </div>
@@ -177,7 +177,7 @@ export default function Biography() {
             >
               <h3 className="text-xl font-bold text-primary-900 dark:text-primary-400">Core Motto</h3>
               <p className="mt-2 text-2xl font-bold italic text-primary-700 dark:text-primary-300">
-                "I Breathe Solutions"
+                &quote;I Breathe Solutions&quot;
               </p>
               <p className="mt-2 text-slate-700 dark:text-slate-300">
                 This philosophy drives every project, initiative, and engagement, reflecting a commitment to not just

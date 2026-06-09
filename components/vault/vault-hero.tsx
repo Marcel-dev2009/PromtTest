@@ -32,7 +32,7 @@ export default function VaultHero() {
             </h1>
 
             <p className="mx-auto mb-10 max-w-2xl text-lg text-slate-300 sm:text-xl">
-              Discover premium digital and physical products designed to help you excel in today's digital landscape and
+              Discover premium digital and physical products designed to help you excel in today&apos;s digital landscape and
               transform your career.
             </p>
           </motion.div>

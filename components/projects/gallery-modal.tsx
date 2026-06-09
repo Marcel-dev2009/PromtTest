@@ -4,7 +4,8 @@ import { useState } from "react"
 import Image from "next/image"
 import { X, ChevronLeft, ChevronRight } from "lucide-react"
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog"
-import { Project } from "@/components/data/projects-data"
+// import { Project } from "@/components/data/projects-data"
+import { Project } from "@/data/projects-data"
 
 interface GalleryModalProps {
   project: Project

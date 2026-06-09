@@ -89,7 +89,7 @@ export default function ValuesVision() {
             </span>
           </h2>
           <p className="mt-4 text-lg text-slate-600 dark:text-slate-300">
-            The principles that guide Owoh Rejoice's work and future aspirations
+            The principles that guide Owoh Rejoice&apos;s work and future aspirations
           </p>
         </motion.div>
 

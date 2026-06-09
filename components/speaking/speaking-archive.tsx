@@ -6,7 +6,7 @@ import { ChevronDown, ChevronUp, Search, Calendar, Filter } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
-import { speakingEngagements } from "@/components/data/speaking-engagements"
+import { speakingEngagements } from "@/data/speaking-engagements"
 import SpeakingCard from "@/components/speaking/speaking-card"
 
 // Get past engagements

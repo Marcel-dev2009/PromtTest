@@ -108,13 +108,13 @@ export default function QuickMessageForm() {
         >
           <Badge className="mb-4 inline-flex items-center gap-1 rounded-full border-0 bg-gradient-to-r from-secondary-700/20 to-primary-700/20 px-3 py-1.5 text-sm font-medium text-white backdrop-blur-sm">
             <Sparkles className="h-3.5 w-3.5 text-secondary-400" />
-            <span>Let's Connect</span>
+            <span>Let&apos;s Connect</span>
           </Badge>
           <h2 className="font-playfair text-3xl font-bold text-white md:text-4xl lg:text-5xl">
             Ready to Breathe Solutions Together?
           </h2>
           <p className="mt-6 text-lg text-slate-300">
-            Whether you're looking to collaborate, innovate, or simply connect, I'm here to turn ideas into impact.
+            Whether you&apos;re looking to collaborate, innovate, or simply connect, I&apos;m here to turn ideas into impact.
           </p>
           <div className="mt-6 h-1 w-20 bg-gradient-to-r from-secondary-700 to-primary-700 mx-auto rounded-full" />
         </motion.div>
@@ -156,7 +156,7 @@ export default function QuickMessageForm() {
                   transition={{ duration: 0.5, delay: 0.4 }}
                   className="mx-auto mt-4 max-w-lg text-lg text-slate-300"
                 >
-                  Thank you for reaching out. I'm excited to connect and will get back to you within 24-48 hours.
+                  Thank you for reaching out. I&apos;m excited to connect and will get back to you within 24-48 hours.
                 </motion.p>
 
                 <motion.div
@@ -241,7 +241,7 @@ export default function QuickMessageForm() {
                       >
                         <div className="text-center">
                           <h3 className="font-playfair text-2xl font-bold text-white">What brings us together?</h3>
-                          <p className="mt-2 text-slate-300">I'm excited to learn how I can help you.</p>
+                          <p className="mt-2 text-slate-300">I&apos;m excited to learn how I can help you.</p>
                         </div>
 
                         <RadioGroup
@@ -287,8 +287,8 @@ export default function QuickMessageForm() {
                         className="space-y-6"
                       >
                         <div className="text-center">
-                          <h3 className="font-playfair text-2xl font-bold text-white">Let's make it happen</h3>
-                          <p className="mt-2 text-slate-300">Share your details and I'll be in touch soon.</p>
+                          <h3 className="font-playfair text-2xl font-bold text-white">Let&apos;s make it happen</h3>
+                          <p className="mt-2 text-slate-300">Share your details and I&apos;ll be in touch soon.</p>
                         </div>
 
                         <div className="grid gap-6 md:grid-cols-2">
@@ -394,7 +394,7 @@ export default function QuickMessageForm() {
               {/* Inspirational quote */}
               <div className="border-t border-white/10 bg-white/5 p-6 text-center">
                 <p className="font-playfair text-lg italic text-white">
-                  "I don't just dream of change—I breathe solutions into existence."
+                  I don&apos;t just dream of change—I breathe solutions into existence.
                 </p>
               </div>
             </motion.div>

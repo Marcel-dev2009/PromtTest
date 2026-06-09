@@ -254,8 +254,9 @@ export default function MissionValuesSection() {
           transition={{ duration: 1, delay: 0.5 }}
         >
           <blockquote className="font-playfair text-2xl italic text-white md:text-3xl">
-            "I don't just dream of change—I breathe solutions into existence."
+            I don&apos;t just dream of change—I breathe solutions into existence.
           </blockquote>
+          
           <div className="mt-4 text-lg font-medium text-secondary-400">— Owoh Rejoice</div>
         </motion.div>
       </div>

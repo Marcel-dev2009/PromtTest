@@ -308,7 +308,7 @@ export default function SpeakingDetail({ engagement, speakingEngagements }: Spea
                         <div className="space-y-6">
                           {engagement.testimonials.map((testimonial, index) => (
                             <div key={index} className="rounded-xl border border-slate-200 bg-slate-50 p-6">
-                              <p className="mb-4 text-lg italic text-slate-700">"{testimonial.quote}"</p>
+                              <p className="mb-4 text-lg italic text-slate-700">&qote;{testimonial.quote}&quote;</p>
 
                               <div className="flex items-center gap-3">
                                 {testimonial.image && (

@@ -1,5 +1,6 @@
 import Image from "next/image"
-import { Product } from "@/components/data/products-data"
+// import { Product } from "@/components/data/products-data"
+import { Product } from "@/data/products-data"
 
 interface ProductDetailProps {
   product: Product

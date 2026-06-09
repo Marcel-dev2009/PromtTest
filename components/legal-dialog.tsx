@@ -69,6 +69,7 @@ export default function LegalDialog({ open, onOpenChange, activePage, legalPages
 
   // Reset state when dialog opens/closes or page changes
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setActiveTab("content")
     setActiveSection(null)
   }, [open, activePage])

@@ -117,7 +117,7 @@ export default function CareerTimeline() {
               <span className="absolute bottom-0 left-0 z-0 h-3 w-full bg-primary-500/30"></span>
             </span>
           </h2>
-          <p className="mt-4 text-lg text-slate-300">Key milestones in Owoh Rejoice's professional journey</p>
+          <p className="mt-4 text-lg text-slate-300">Key milestones in Owoh Rejoice&apos;s professional journey</p>
         </motion.div>
 
         <div className="relative mt-16">

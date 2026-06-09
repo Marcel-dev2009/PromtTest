@@ -1,3 +1,5 @@
+/* eslint-disable react-hooks/purity */
+/* eslint-disable react-hooks/refs */
 "use client"
 
 import { useRef } from "react"

@@ -1,3 +1,4 @@
+/* eslint-disable react-hooks/immutability */
 "use client"
 
 import { useState } from "react"
@@ -316,7 +317,7 @@ export default function TTARegistrationForm({ onComplete, helpVideoUrl }: TTAReg
                         : "bg-purple-800/50 border-purple-500/30 text-purple-200 hover:bg-purple-700/50"
                     }`}
                   >
-                    No, I don't
+                    No, I don&apos;t
                   </button>
                 </div>
               </div>

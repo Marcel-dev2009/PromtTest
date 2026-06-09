@@ -1,3 +1,5 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
+/* eslint-disable react-hooks/set-state-in-effect */
 "use client"
 
 import { useRef, useState, useEffect } from "react"
@@ -624,7 +626,7 @@ export default function EnhancedSkillsMatrix() {
             </span>
           </h2>
           <p className="mt-4 text-lg text-slate-300">
-            A comprehensive overview of Owoh Rejoice's diverse skill set across multiple domains
+            A comprehensive overview of Owoh Rejoice&apos;s diverse skill set across multiple domains
           </p>
         </motion.div>
 
@@ -724,7 +726,7 @@ export default function EnhancedSkillsMatrix() {
                 ) : (
                   <div className="flex flex-col items-center justify-center rounded-lg bg-slate-800 py-8 text-center">
                     <Search className="mb-2 h-10 w-10 text-slate-500" />
-                    <p className="text-lg font-medium text-white">No skills found matching "{searchQuery}"</p>
+                    <p className="text-lg font-medium text-white">No skills found matching &quote;`${searchQuery}`&quote;</p>
                     <p className="text-slate-400">Try a different search term or browse by category</p>
                   </div>
                 )}

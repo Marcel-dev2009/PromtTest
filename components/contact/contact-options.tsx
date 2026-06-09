@@ -93,7 +93,7 @@ export default function ContactOptions() {
         <div className="mx-auto mb-16 max-w-3xl text-center">
           <h2 className="font-playfair text-3xl font-bold text-slate-900 md:text-4xl">Multiple Ways to Connect</h2>
           <p className="mt-4 text-lg text-slate-600">
-            Choose the communication channel that works best for you. I'm accessible through various platforms to ensure
+            Choose the communication channel that works best for you. I&apos;m accessible through various platforms to ensure
             seamless connection.
           </p>
           <div className="mx-auto mt-4 h-1 w-20 rounded-full bg-gradient-to-r from-secondary-500 to-primary-500" />

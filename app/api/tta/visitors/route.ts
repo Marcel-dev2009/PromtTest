@@ -1,6 +1,7 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 import { NextResponse } from "next/server"
 import { auth } from "@clerk/nextjs/server"
-import { sql } from "@/lib/db"
+import { db } from "@/lib/db"
 
 export async function GET(req: Request) {
   try {
@@ -68,9 +69,9 @@ export async function GET(req: Request) {
       ELSE age::text
     END AS age_range FROM tta_visitors ${whereClause} ORDER BY ${sortCol} ${sortDir} NULLS LAST, created_at DESC NULLS LAST LIMIT $${values.length+1} OFFSET $${values.length+2}`
     const countQuery = `SELECT COUNT(*)::int as total, SUM((visits_count>1)::int)::int as returning FROM tta_visitors ${whereClause}`
-    const rows = await sql.query(listQuery, [...values, limit, offset])
-    const totals = await sql.query(countQuery, values)
-    return NextResponse.json({ data: rows, stats: totals?.[0] || { total: 0, returning: 0 }, page, limit })
+    const rows = await db.query(listQuery, [...values, limit, offset])
+    const totals = await db.query(countQuery, values)
+    return NextResponse.json({ data: rows, stats: totals?.rows[0] || { total: 0, returning: 0 }, page, limit })
   } catch (e) {
     return NextResponse.json({ error: "Failed to list visitors" }, { status: 500 })
   }
@@ -82,7 +83,7 @@ export async function DELETE(req: Request) {
   try {
     const { id } = await req.json()
     if (!id) return NextResponse.json({ error: "Missing id" }, { status: 400 })
-    await sql`DELETE FROM tta_visitors WHERE id = ${id}`
+    await db.query(`DELETE FROM tta_visitors WHERE id = ${id}`)
     return NextResponse.json({ success: true })
   } catch (e) {
     return NextResponse.json({ error: "Failed to delete visitor" }, { status: 500 })

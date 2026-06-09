@@ -44,11 +44,11 @@ export default function ContactHero() {
         >
           <Badge className="mb-4 inline-flex items-center gap-1 rounded-full border-0 bg-gradient-to-r from-secondary-700/20 to-primary-700/20 px-3 py-1.5 text-sm font-medium text-white backdrop-blur-sm">
             <Sparkles className="h-3.5 w-3.5 text-secondary-400" />
-            <span>Let's Connect</span>
+            <span>Let&apos;s Connect</span>
           </Badge>
 
           <h1 className="font-playfair text-4xl font-bold text-white md:text-5xl lg:text-6xl">
-            Let's Create Something{" "}
+            Let&apos;s Create Something{" "}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-secondary-400 to-primary-400">
               Extraordinary
             </span>{" "}
@@ -56,8 +56,8 @@ export default function ContactHero() {
           </h1>
 
           <p className="mt-6 text-lg text-slate-300 md:text-xl">
-            Whether you're looking to collaborate, innovate, or simply connect, I'm here to turn ideas into impact.
-            Let's start a conversation that could change everything.
+            Whether you&apos;re looking to collaborate, innovate, or simply connect, I&apos;m here to turn ideas into impact.
+            Let&apos;s start a conversation that could change everything.
           </p>
 
           <div className="mt-6 h-1 w-20 bg-gradient-to-r from-secondary-700 to-primary-700 mx-auto rounded-full" />

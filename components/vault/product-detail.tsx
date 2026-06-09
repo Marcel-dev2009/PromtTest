@@ -22,7 +22,8 @@ import { Badge } from "@/components/ui/badge"
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
 import Image from "next/image"
 import Link from "next/link"
-import type { Product } from "@/components/data/vault-data"
+// import type { Product } from "@/components/data/vault-data"
+import type { Product } from "@/data/vault-data"
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogDescription } from "@/components/ui/dialog"
 
 // Currency conversion rate (for demonstration)
@@ -223,11 +224,11 @@ export default function ProductDetail({ product }: ProductDetailProps) {
                   <div className="prose prose-slate max-w-none">
                     <p>
                       This premium {product.type} is designed to take you from beginner to professional level. Whether
-                      you're just starting out or looking to enhance your existing skills, this resource provides
+                      you&apos;re just starting out or looking to enhance your existing skills, this resource provides
                       everything you need to succeed.
                     </p>
 
-                    <h3>What You'll Learn</h3>
+                    <h3>What You&apos;ll Learn</h3>
                     <ul>
                       <li>Master the fundamentals and advanced concepts</li>
                       <li>Implement industry best practices and techniques</li>
@@ -545,7 +546,7 @@ export default function ProductDetail({ product }: ProductDetailProps) {
         <DialogContent className="sm:max-w-md">
           <DialogHeader>
             <DialogTitle>Complete Your Purchase</DialogTitle>
-            <DialogDescription>You're about to be redirected to our secure payment processor.</DialogDescription>
+            <DialogDescription>You&apos;re about to be redirected to our secure payment processor.</DialogDescription>
           </DialogHeader>
 
           <div className="flex items-center space-x-4 py-4">
@@ -574,7 +575,7 @@ export default function ProductDetail({ product }: ProductDetailProps) {
 
           <div className="rounded-lg bg-slate-50 p-4">
             <p className="text-sm text-slate-700">
-              You'll be redirected to our secure payment processor to complete your purchase. After payment, you'll
+              You&apos;ll be redirected to our secure payment processor to complete your purchase. After payment, you&apos;ll
               receive immediate access to your product.
             </p>
           </div>

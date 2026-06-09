@@ -1,10 +1,10 @@
 "use client"
-
+import Link from "next/link"
 import { useState } from "react"
 import { motion, AnimatePresence } from "framer-motion"
 import { Code, Users, Lightbulb, Globe, Check, ArrowRight, ChevronDown } from "lucide-react"
 import { Button } from "@/components/ui/button"
-import { collaborationOpportunities } from "@/components/data/projects-data"
+import { collaborationOpportunities } from "@/data/projects-data"
 
 export default function CollaborationSection() {
   const [activeTab, setActiveTab] = useState(collaborationOpportunities[0].id)
@@ -124,7 +124,7 @@ export default function CollaborationSection() {
                             </a>
                           </Button>
                           <Button asChild size="sm" variant="outline" className="border-white/10 bg-white/5 text-white hover:bg-white/10">
-                            <a href="/projects">Learn More</a>
+                            <Link href="/projects">Learn More</Link>
                           </Button>
                         </div>
                       </div>
@@ -150,7 +150,7 @@ export default function CollaborationSection() {
               </div>
               <h3 className="mb-3 text-xl font-bold text-white">Ready to Collaborate?</h3>
               <p className="mb-6 text-slate-300">
-                Let's discuss your project ideas and explore how we can work together to bring your vision to life.
+                Let&apos;s discuss your project ideas and explore how we can work together to bring your vision to life.
               </p>
               <div className="flex flex-col sm:flex-row gap-3 justify-center">
                 <Button 
@@ -169,9 +169,9 @@ export default function CollaborationSection() {
                   variant="outline" 
                   className="border-white/20 bg-white/5 text-white hover:bg-white/10 hover:border-white/30 transition-all duration-300"
                 >
-                  <a href="/projects" className="flex items-center gap-2">
+                  <Link href="/projects" className="flex items-center gap-2">
                     <span>View My Work</span>
-                  </a>
+                  </Link>
                 </Button>
               </div>
             </div>
@@ -239,7 +239,7 @@ export default function CollaborationSection() {
                   </a>
                 </Button>
                 <Button asChild variant="outline" className="border-white/10 bg-white/5 text-white hover:bg-white/10">
-                  <a href="/projects">Learn More</a>
+                  <Link href="/projects">Learn More</Link>
                 </Button>
               </div>
             </motion.div>

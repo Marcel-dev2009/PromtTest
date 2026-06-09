@@ -1,4 +1,5 @@
-import { products } from "@/components/data/vault-data"
+
+import { products } from "@/data/vault-data"
 import ProductDetail from "@/components/vault/product-detail"
 import { notFound } from "next/navigation"
 

@@ -5,6 +5,7 @@ import { motion } from "framer-motion"
 import { ChevronLeft, ChevronRight, Star, Quote } from "lucide-react"
 import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
+import Image from "next/image"
 
 // Testimonial data
 const testimonials = [
@@ -96,7 +97,7 @@ export default function ContactTestimonials() {
           <h2 className="font-playfair text-3xl font-bold text-white md:text-4xl">Responsive Communication</h2>
 
           <p className="mt-4 text-lg text-slate-300">
-            Don't just take my word for it. Here's what others say about my communication and response time.
+            Don&apos;t just take my word for it. Here&apos;s what others say about my communication and response time.
           </p>
 
           <div className="mt-4 h-1 w-20 bg-gradient-to-r from-secondary-700 to-primary-700 mx-auto rounded-full" />
@@ -122,7 +123,7 @@ export default function ContactTestimonials() {
                     <div className="flex flex-col md:flex-row md:items-start gap-6">
                       <div className="flex-shrink-0">
                         <div className="relative h-20 w-20 overflow-hidden rounded-full border-2 border-white/20">
-                          <img
+                          <Image
                             src={testimonial.image || "/placeholder.svg"}
                             alt={testimonial.name}
                             className="h-full w-full object-cover"
@@ -147,7 +148,7 @@ export default function ContactTestimonials() {
                           </Badge>
                         </div>
 
-                        <blockquote className="mb-6 text-xl italic text-white">"{testimonial.content}"</blockquote>
+                        <blockquote className="mb-6 text-xl italic text-white">`${testimonial.content}`</blockquote>
 
                         <div>
                           <p className="font-semibold text-white">{testimonial.name}</p>

@@ -56,7 +56,7 @@ export default function DownloadSection() {
             </span>
           </h2>
           <p className="mt-4 text-lg text-slate-600 dark:text-slate-300">
-            Access Owoh Rejoice's CV, press kit, and media resources
+            Access Owoh Rejoice&apos;s CV, press kit, and media resources
           </p>
         </motion.div>
 
@@ -78,7 +78,7 @@ export default function DownloadSection() {
                 <div>
                   <h3 className="text-xl font-bold text-slate-900 dark:text-white">Professional CV</h3>
                   <p className="mt-2 text-slate-600 dark:text-slate-300">
-                    Download Owoh Rejoice's comprehensive curriculum vitae, detailing professional experience,
+                    Download Owoh Rejoice&apos;s comprehensive curriculum vitae, detailing professional experience,
                     education, skills, and achievements.
                   </p>
 
@@ -232,7 +232,7 @@ export default function DownloadSection() {
                 <div className="rounded-lg border border-slate-200 bg-slate-50 p-4 dark:border-slate-700 dark:bg-slate-800">
                   <h4 className="mb-3 font-semibold text-slate-900 dark:text-white">Request Custom Assets</h4>
                   <p className="mb-4 text-sm text-slate-600 dark:text-slate-300">
-                    Need specific media assets? Fill out this form and we'll get back to you shortly.
+                    Need specific media assets? Fill out this form and we&apos;ll get back to you shortly.
                   </p>
 
                   <form onSubmit={handleSubmit}>
@@ -257,7 +257,7 @@ export default function DownloadSection() {
 
                       {isSuccess && (
                         <p className="text-center text-sm font-medium text-green-600 dark:text-green-400">
-                          Request sent successfully! We'll be in touch soon.
+                          Request sent successfully! We&apos;ll be in touch soon.
                         </p>
                       )}
                     </div>

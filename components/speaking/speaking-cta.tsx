@@ -50,7 +50,7 @@ export default function SpeakingCTA() {
 
           <p className="mt-6 text-lg text-slate-300">
             Looking for a speaker who can inspire and educate your audience on technology, leadership, and innovation?
-            Let's discuss how I can contribute to your next event.
+            Let&apos;s discuss how I can contribute to your next event.
           </p>
 
           <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">

@@ -74,7 +74,7 @@ export default function ContactAvailability() {
           <h2 className="text-3xl font-bold text-slate-900 md:text-4xl font-playfair">When Can We Connect?</h2>
 
           <p className="mt-4 text-lg text-slate-600">
-            I've set aside dedicated time slots for meetings, consultations, and collaborations. Check my availability
+            I&apos;ve set aside dedicated time slots for meetings, consultations, and collaborations. Check my availability
             below and choose a time that works for you.
           </p>
 
@@ -177,7 +177,7 @@ export default function ContactAvailability() {
                 <div className="bg-slate-50 rounded-lg p-4 border border-slate-200">
                   <h4 className="font-medium text-slate-900 mb-2">Need a Different Time?</h4>
                   <p className="text-sm text-slate-600 mb-4">
-                    If none of these times work for you, please mention your preferred time in your message, and I'll do
+                    If none of these times work for you, please mention your preferred time in your message, and I&apos;ll do
                     my best to accommodate.
                   </p>
                   <Badge className="bg-gradient-to-r from-secondary-100 to-primary-100 text-primary-800 border-0">

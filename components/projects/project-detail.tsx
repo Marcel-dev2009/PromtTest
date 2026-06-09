@@ -8,7 +8,8 @@ import ReactMarkdown from "react-markdown"
 import { ArrowLeft, ExternalLink, Github, Calendar, Clock, Users, Tag } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { Badge } from "@/components/ui/badge"
-import type { Project } from "@/components/data/projects-data"
+// import type { Project } from "@/components/data/projects-data"
+import type { Project } from "@/data/projects-data"
 import remarkBreaks from "remark-breaks"
 
 interface ProjectDetailProps {

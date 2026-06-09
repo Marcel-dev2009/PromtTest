@@ -3,7 +3,7 @@
 import { useRef, useState } from "react"
 import { motion, useInView } from "framer-motion"
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
-import { speakingEngagements } from "@/components/data/speaking-engagements"
+import { speakingEngagements } from "@/data/speaking-engagements"
 import SpeakingCard from "@/components/speaking/speaking-card"
 
 // Define categories based on event types

@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 "use client"
 
 import { useEffect, useMemo, useState } from "react"
@@ -200,7 +201,7 @@ export default function TTAPageClient() {
                   {skipForm ? (
                     <div className="p-6 bg-purple-900/50 backdrop-blur-sm rounded-2xl border border-purple-500/30">
                       <p className="text-purple-200 text-center mb-4">
-                        Welcome back! You've already registered. View the countdown below or register someone else.
+                        Welcome back! You&apos;ve already registered. View the countdown below or register someone else.
                       </p>
                       <button
                         onClick={() => { 

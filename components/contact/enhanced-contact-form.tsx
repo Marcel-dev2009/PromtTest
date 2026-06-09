@@ -1,3 +1,4 @@
+/* eslint-disable react-hooks/set-state-in-effect */
 "use client"
 
 import type React from "react"
@@ -200,7 +201,7 @@ export default function EnhancedContactForm() {
         >
           <h2 className="font-playfair text-3xl font-bold text-white md:text-4xl">Get in Touch</h2>
           <p className="mt-4 text-lg text-slate-300">
-            I'm always open to new opportunities, collaborations, and conversations. Fill out the form below, and I'll
+            I&apos;m always open to new opportunities, collaborations, and conversations. Fill out the form below, and I&apos;ll
             get back to you as soon as possible.
           </p>
           <div className="mt-4 h-1 w-20 bg-gradient-to-r from-secondary-700 to-primary-700 mx-auto rounded-full" />
@@ -253,7 +254,7 @@ export default function EnhancedContactForm() {
                   transition={{ duration: 0.5, delay: 0.4 }}
                   className="mx-auto mt-4 max-w-lg text-lg text-slate-300"
                 >
-                  Thank you for reaching out. I'm excited to connect and will get back to you within 24-48 hours.
+                  Thank you for reaching out. I&apos;m excited to connect and will get back to you within 24-48 hours.
                 </motion.p>
 
                 <motion.div

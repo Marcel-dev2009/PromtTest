@@ -5,7 +5,7 @@ import { motion, useInView } from "framer-motion"
 import { Mic, ArrowRight } from "lucide-react"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
-import { speakingEngagements } from "@/components/data/speaking-engagements"
+import { speakingEngagements } from "@/data/speaking-engagements"
 
 // Calculate statistics
 const stats = {

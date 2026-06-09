@@ -1,6 +1,7 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 import { NextResponse } from "next/server"
 import { auth } from "@clerk/nextjs/server"
-import { sql } from "@/lib/db"
+import { db } from "@/lib/db"
 
 type ParamsPromise = Promise<{ id: string }>
 
@@ -8,9 +9,9 @@ type ParamsPromise = Promise<{ id: string }>
 export async function GET(_request: Request, { params }: { params: ParamsPromise }) {
   try {
     const { id } = await params
-    const rows = await sql`SELECT * FROM recognitions WHERE id = ${id}`
-    if (!rows || rows.length === 0) return NextResponse.json({ error: "Not found" }, { status: 404 })
-    return NextResponse.json({ data: rows[0] })
+    const result = await db.query(`SELECT * FROM recognitions WHERE id = ${id}`)
+    if (!result || result.rows.length === 0) return NextResponse.json({ error: "Not found" }, { status: 404 })
+    return NextResponse.json({ data: result.rows[0] })
   } catch (error) {
     console.error("Recognition fetch error:", error)
     return NextResponse.json({ error: "Failed to fetch recognition" }, { status: 500 })
@@ -39,9 +40,9 @@ export async function PUT(request: Request, { params }: { params: ParamsPromise 
     })
     if (!fields.length) return NextResponse.json({ error: "No fields to update" }, { status: 400 })
     const query = `UPDATE recognitions SET ${fields.join(", ")}, updated_at = NOW() WHERE id = $${fields.length + 1} RETURNING *`
-    const rows = await sql.query(query, [...values, id])
-    if (!rows || rows.length === 0) return NextResponse.json({ error: "Not found" }, { status: 404 })
-    return NextResponse.json({ data: rows[0] })
+    const result = await db.query(query, [...values, id])
+    if (!result || result.rows.length === 0) return NextResponse.json({ error: "Not found" }, { status: 404 })
+    return NextResponse.json({ data: result.rows[0] })
   } catch (error) {
     console.error("Recognition update error:", error)
     return NextResponse.json({ error: "Failed to update recognition" }, { status: 500 })
@@ -54,7 +55,7 @@ export async function DELETE(_request: Request, { params }: { params: ParamsProm
   if (!userId) return NextResponse.json({ error: "Unauthorized" }, { status: 401 })
   try {
     const { id } = await params
-    await sql`DELETE FROM recognitions WHERE id = ${id}`
+    await db.query(`DELETE FROM recognitions WHERE id = ${id}`)
     return NextResponse.json({ success: true })
   } catch (error) {
     console.error("Recognition delete error:", error)

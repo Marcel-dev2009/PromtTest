@@ -8,7 +8,7 @@ import { Calendar, MapPin, ArrowRight, Download, Eye } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { ExternalLink } from "@/components/ui/external-link"
 import DocumentViewer from "@/components/ui/document-viewer"
-import { speakingEngagements } from "@/components/data/speaking-engagements"
+import { speakingEngagements } from "@/data/speaking-engagements"
 
 // Get upcoming events
 const upcomingEvents = speakingEngagements

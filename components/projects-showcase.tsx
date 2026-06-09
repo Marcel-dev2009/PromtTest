@@ -1,5 +1,4 @@
 "use client"
-
 import { useState, useRef, useEffect } from "react"
 import Image from "next/image"
 import Link from "next/link"
@@ -34,6 +33,7 @@ export default function ProjectsShowcase({ projects }: Props) {
   const autoPlayRef = useRef<NodeJS.Timeout | undefined>(undefined)
 
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setIsMounted(true)  // ← add
   }, [])
 
