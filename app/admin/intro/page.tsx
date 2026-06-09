@@ -617,7 +617,7 @@ export default function AdminIntroPage() {
                 <GripVertical className="mt-2 h-4 w-4 text-gray-300" />
                 <div className="flex-1 space-y-2">
                   <input
-                    className="w-full rounded-md border border-gray-300 p-2 text-sm bg-slate-100"
+                    className="w-full rounded-md border border-gray-300 p-2 text-sm bg-slate-100 text-black"
                     value={fact.text}
                     onChange={(e) => updateIdentityFact(i, { text: e.target.value })}
                     placeholder="e.g., I Love Jesus"
@@ -626,7 +626,7 @@ export default function AdminIntroPage() {
                     <select
                       value={fact.icon}
                       onChange={(e) => updateIdentityFact(i, { icon: e.target.value })}
-                      className="rounded-md border border-gray-300 p-2 text-sm"
+                      className="rounded-md border border-gray-300 p-2 text-sm bg-slate-100 text-black"
                     >
                       {ICON_OPTIONS.map((opt) => (
                         <option key={opt.value} value={opt.value}>{opt.label}</option>
@@ -637,7 +637,7 @@ export default function AdminIntroPage() {
                         type="color"
                         value={fact.color}
                         onChange={(e) => updateIdentityFact(i, { color: e.target.value })}
-                        className=" bg-slate-100 h-9 w-9 cursor-pointer rounded"
+                        className=" bg-slate-100 h-9 w-9 cursor-pointer rounded shadow-md"
                       />
                       <span className="text-xs text-gray-400">Color</span>
                     </div>
@@ -667,7 +667,7 @@ export default function AdminIntroPage() {
                 <select
                   value={phase.icon}
                   onChange={(e) => updatePhase(i, { icon: e.target.value })}
-                  className=" bg-slate-100 rounded-md border border-gray-300 p-2 text-sm text-black/50"
+                  className=" bg-slate-100 rounded-md border border-gray-300 p-2 text-sm text-black"
                 >
                   {ICON_OPTIONS.map((opt) => (
                     <option key={opt.value} value={opt.value}>{opt.label}</option>
