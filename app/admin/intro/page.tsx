@@ -307,7 +307,7 @@ export default function AdminIntroPage() {
                 max={20}
                 value={form.intro_duration}
                 onChange={(e) => update("intro_duration", Number(e.target.value))}
-                className="mt-1 w-full rounded-md border border-gray-300 p-2"
+                className="mt-1 w-full rounded-md border border-gray-300 p-2 bg-slate-100"
               />
             </div>
             <div>
@@ -315,7 +315,7 @@ export default function AdminIntroPage() {
               <input
                 value={form.name}
                 onChange={(e) => update("name", e.target.value)}
-                className="mt-1 w-full rounded-md border border-gray-300 p-2"
+                className="mt-1 w-full rounded-md border border-gray-300 p-2 bg-slate-100"
               />
             </div>
             <div>
@@ -324,7 +324,7 @@ export default function AdminIntroPage() {
                 maxLength={3}
                 value={form.logo_text}
                 onChange={(e) => update("logo_text", e.target.value)}
-                className="mt-1 w-full rounded-md border border-gray-300 p-2"
+                className="mt-1 w-full rounded-md border border-gray-300 p-2 bg-slate-100"
               />
             </div>
             <div className="sm:col-span-2">
@@ -332,7 +332,7 @@ export default function AdminIntroPage() {
               <input
                 value={form.tagline}
                 onChange={(e) => update("tagline", e.target.value)}
-                className="mt-1 w-full rounded-md border border-gray-300 p-2"
+                className="mt-1 w-full rounded-md border border-gray-300 p-2 bg-slate-100"
               />
             </div>
             <div className="flex items-center gap-3">
@@ -341,7 +341,7 @@ export default function AdminIntroPage() {
                 type="checkbox"
                 checked={form.show_particles}
                 onChange={(e) => update("show_particles", e.target.checked)}
-                className="h-4 w-4"
+                className="h-4 w-4 "
               />
               <label htmlFor="show_particles" className="text-sm font-medium text-gray-700">
                 Show Particle Effects
@@ -426,7 +426,7 @@ export default function AdminIntroPage() {
                     label="Upload Profile Image"
                   />
                   <input
-                    className="w-full rounded-md border border-gray-300 p-2 text-sm"
+                    className="w-full rounded-md border border-gray-300 p-2 text-sm bg-slate-100"
                     value={form.profile_image_url}
                     onChange={(e) => update("profile_image_url", e.target.value)}
                     placeholder="Or paste image URL"
@@ -490,7 +490,7 @@ export default function AdminIntroPage() {
                     label="Upload Background Image"
                   />
                   <input
-                    className="w-full rounded-md border border-gray-300 p-2 text-sm"
+                    className="w-full rounded-md border border-gray-300 p-2 text-sm bg-slate-100"
                     value={form.background_image_url}
                     onChange={(e) => update("background_image_url", e.target.value)}
                     placeholder="Or paste background image URL"
@@ -562,7 +562,7 @@ export default function AdminIntroPage() {
                     <span className="text-xs text-gray-400">MP4, WebM (max ~100MB)</span>
                   </div>
                   <input
-                    className="w-full rounded-md border border-gray-300 p-2 text-sm"
+                    className="w-full rounded-md border border-gray-300 p-2 text-sm bg-slate-100"
                     value={form.background_video_url}
                     onChange={(e) => update("background_video_url", e.target.value)}
                     placeholder="Or paste Cloudinary / external video URL"
@@ -674,7 +674,7 @@ export default function AdminIntroPage() {
                   ))}
                 </select>
                 <input
-                  className="flex-1 rounded-md border border-gray-300 p-2 text-sm"
+                  className="flex-1 rounded-md border border-gray-300 p-2 text-sm bg-slate-100"
                   value={phase.text}
                   onChange={(e) => updatePhase(i, { text: e.target.value })}
                   placeholder="Loading phase message..."
