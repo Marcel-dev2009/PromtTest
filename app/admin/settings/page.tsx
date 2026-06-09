@@ -145,11 +145,11 @@ export default function AdminSettingsPage() {
       <form onSubmit={submit} className="space-y-6">
         <div>
           <label className="block text-sm font-medium text-gray-700">Site Title</label>
-          <input className="mt-1 w-full rounded-md border border-gray-300 p-2" value={form.site_title} onChange={e => update("site_title", e.target.value)} />
+          <input className="mt-1 w-full rounded-md border border-gray-300 p-2 text-black bg-slate-100" value={form.site_title} onChange={e => update("site_title", e.target.value)} />
         </div>
         <div>
           <label className="block text-sm font-medium text-gray-700">Tagline</label>
-            <input className="mt-1 w-full rounded-md border border-gray-300 p-2" value={form.tagline} onChange={e => update("tagline", e.target.value)} />
+            <input className="mt-1 w-full rounded-md border border-gray-300 p-2 text-black bg-slate-100" value={form.tagline} onChange={e => update("tagline", e.target.value)} />
         </div>
         <div className="space-y-2">
           <label className="block text-sm font-medium text-gray-700">Background Music</label>
@@ -164,7 +164,7 @@ export default function AdminSettingsPage() {
             overwrite={overwriteExisting}
             overwritePublicId={form.background_music_public_id || null}
           />
-          <input className="mt-1 w-full rounded-md border border-gray-300 p-2" value={form.background_music_url} onChange={e => update("background_music_url", e.target.value)} placeholder="Or paste an external URL" />
+          <input className="mt-1 w-full rounded-md border border-gray-300 p-2 bg-slate-100 text-100" value={form.background_music_url} onChange={e => update("background_music_url", e.target.value)} placeholder="Or paste an external URL" />
           <div className="flex items-center gap-2">
             <input
               id="overwrite_audio"
