@@ -111,7 +111,7 @@ export default function TestimonialsSection() {
                 <Quote className="h-20 w-20" />
               </div>
 
-              <blockquote className="relative z-10 mb-6 text-lg text-slate-300">&quote;{testimonial.quote}&quote;</blockquote>
+              <blockquote className="relative z-10 mb-6 text-lg text-slate-300">&quot;{testimonial.quote}&quot;</blockquote>
 
               <div className="flex items-center gap-4">
                 <div className="relative h-12 w-12 overflow-hidden rounded-full">

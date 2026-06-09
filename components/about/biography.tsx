@@ -177,7 +177,7 @@ export default function Biography() {
             >
               <h3 className="text-xl font-bold text-primary-900 dark:text-primary-400">Core Motto</h3>
               <p className="mt-2 text-2xl font-bold italic text-primary-700 dark:text-primary-300">
-                &quote;I Breathe Solutions&quot;
+                &quot;I Breathe Solutions&quot;
               </p>
               <p className="mt-2 text-slate-700 dark:text-slate-300">
                 This philosophy drives every project, initiative, and engagement, reflecting a commitment to not just
