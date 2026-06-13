@@ -18,17 +18,17 @@ export const metadata = {
 }
 
 export default async function VaultPage() {
-  const comingSoon = await getComingSoonPage("/my-vault")
-  if (comingSoon.enabled) {
-    return (
-      <ComingSoon
-        title={comingSoon.title ?? undefined}
-        description={comingSoon.description ?? undefined}
-        estimatedDate={comingSoon.estimated_date ?? undefined}
-        showNotifyMe={comingSoon.show_notify_me ?? undefined}
-      />
-    )
-  }
+  // const comingSoon = await getComingSoonPage("/my-vault")
+  // if (comingSoon.enabled) {
+  //   return (
+  //     <ComingSoon
+  //       title={comingSoon.title ?? undefined}
+  //       description={comingSoon.description ?? undefined}
+  //       estimatedDate={comingSoon.estimated_date ?? undefined}
+  //       showNotifyMe={comingSoon.show_notify_me ?? undefined}
+  //     />
+  //   )
+  // }
 
   const storefrontUrl = process.env.SQUADCO_STOREFRONT_URL ?? "https://pay.squadco.com/ZCYEVSHX"
 

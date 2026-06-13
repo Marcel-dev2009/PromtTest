@@ -10,7 +10,7 @@ import { useState } from "react"
 import {
   Menu, X, LayoutDashboard, Link2, BarChart3, ChevronRight,
   FolderKanban, Mic, FileText, Play, Settings, User,
-  GraduationCap, Sliders, Globe,
+  GraduationCap, Sliders, Globe, ShoppingBag,
 } from "lucide-react"
 import { ScrollArea } from "@/components/ui/scroll-area"
 import { Separator } from "@/components/ui/separator"
@@ -47,6 +47,7 @@ const navGroups: NavGroup[] = [
       { href: "/admin/pages", icon: <FileText size={18} />, label: "Pages & Sections" },
       { href: "/admin/intro", icon: <Play size={18} />, label: "Intro Animation" },
       { href: "/admin/urls", icon: <Link2 size={18} />, label: "URL Management" },
+      { href: "/admin/product-status", icon: <ShoppingBag size={18} />, label: "Product Status" },
     ],
   },
   {

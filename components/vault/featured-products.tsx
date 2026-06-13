@@ -1,50 +1,29 @@
 "use client"
 
 import { motion } from "framer-motion"
-import { Clock, FileText, Package, ArrowRight } from "lucide-react"
+import { Clock, FileText, Package, ArrowRight, Download } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { Badge } from "@/components/ui/badge"
 import Image from "next/image"
 import Link from "next/link"
-import { products } from "@/data/vault-data"
-import { useState, useEffect } from "react"
+import { products, type Product } from "@/data/vault-data"
+import { useState } from "react"
+import DownloadModal from "@/components/vault/download-modal"
 
-// Get only featured products
-const featuredProducts = products.filter((product) => product.featured)
-
-// Currency conversion rate (for demonstration)
+const featuredProducts = products.filter((p) => p.featured)
 const USD_TO_NGN = 1500
 
+const formatNairaPrice = (price: number) =>
+  new Intl.NumberFormat("en-NG", {
+    style: "currency", currency: "NGN",
+    minimumFractionDigits: 0, maximumFractionDigits: 0,
+  }).format(price * USD_TO_NGN)
+
 export default function FeaturedProducts() {
-  const [isNigeria, setIsNigeria] = useState(false)
+  const [downloadTarget, setDownloadTarget] = useState<Product | null>(null)
 
-  // Detect if user is from Nigeria (simplified for demo)
-  useEffect(() => {
-    // In a real implementation, you would use a geolocation API
-    // This is just a placeholder for demonstration
-    const checkLocation = async () => {
-      try {
-        // Simulate geolocation check
-        // In a real app, you'd use a service like ipinfo.io or similar
-        const isFromNigeria = false // Set this based on actual geolocation
-        setIsNigeria(isFromNigeria)
-      } catch (error) {
-        console.error("Error detecting location:", error)
-        setIsNigeria(false)
-      }
-    }
-
-    checkLocation()
-  }, [])
-
-  // Format price in Naira
-  const formatNairaPrice = (price: number) => {
-    return new Intl.NumberFormat("en-NG", {
-      style: "currency",
-      currency: "NGN",
-      minimumFractionDigits: 0,
-      maximumFractionDigits: 0,
-    }).format(price * USD_TO_NGN)
+  const handleDownloadComplete = (product: Product, _format: string) => {
+    window.open(product.squadcoLink, "_blank", "noopener,noreferrer")
   }
 
   return (
@@ -76,8 +55,7 @@ export default function FeaturedProducts() {
                   <Image
                     src={product.image || "/placeholder.svg?height=500&width=800&query=digital product"}
                     alt={product.title}
-                    width={500}
-                    height={300}
+                    width={500} height={300}
                     className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                   />
                   {product.salePrice && (
@@ -90,9 +68,7 @@ export default function FeaturedProducts() {
 
               <div className="p-5">
                 <div className="mb-2 flex items-center justify-between">
-                  <Badge variant="secondary" className="bg-slate-100 text-slate-700">
-                    {product.category}
-                  </Badge>
+                  <Badge variant="secondary" className="bg-slate-100 text-slate-700">{product.category}</Badge>
                 </div>
 
                 <Link href={`/my-vault/product/${product.id}`} className="block">
@@ -125,7 +101,6 @@ export default function FeaturedProducts() {
                 </div>
 
                 <div className="mb-4">
-                  {/* Dual currency display */}
                   {product.salePrice ? (
                     <div className="space-y-1">
                       <div className="flex items-center">
@@ -145,12 +120,22 @@ export default function FeaturedProducts() {
                   )}
                 </div>
 
-                <div className="flex space-x-3">
+                <div className="flex gap-2">
                   <Button asChild className="flex-1 bg-gradient-to-r from-secondary-600 to-primary-600 text-white border-none">
                     <Link href={`/my-vault/product/${product.id}`} className="flex items-center justify-center">
                       <span>View Details</span>
                       <ArrowRight className="ml-2 h-4 w-4" />
                     </Link>
+                  </Button>
+
+                  <Button
+                    variant="outline"
+                    size="icon"
+                    title="Download"
+                    className="shrink-0 border-slate-200 text-slate-600 hover:border-primary-300 hover:bg-primary-50 hover:text-primary-700"
+                    onClick={() => setDownloadTarget(product)}
+                  >
+                    <Download className="h-4 w-4" />
                   </Button>
                 </div>
               </div>
@@ -172,6 +157,16 @@ export default function FeaturedProducts() {
           </Button>
         </div>
       </div>
+
+      {/* ── Download Modal (shared across cards) ── */}
+      {downloadTarget && (
+        <DownloadModal
+          product={downloadTarget}
+          open={!!downloadTarget}
+          onOpenChange={(open) => { if (!open) setDownloadTarget(null) }}
+          onComplete={(format) => handleDownloadComplete(downloadTarget, format)}
+        />
+      )}
     </section>
   )
 }
